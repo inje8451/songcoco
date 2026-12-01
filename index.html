@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>송코코 · 코스트코 송도 할인 (12월 1주) | 쿠팡 최저가 비교</title>
+<meta name="description" content="송코코가 정리한 2026년 12월 1주차(11/30~12/13) 코스트코 송도점 할인 17개와 쿠팡 최저가 비교. 쿠팡이 더 싼 품목은 따로 모아봅니다." />
+<style>
+  :root{
+    --navy:#0b3b6f;
+    --navy-deep:#07294d;
+    --red:#d81b3c;
+    --red-soft:#ffe8ec;
+    --green:#0d7a4f;
+    --green-soft:#e6f5ee;
+    --orange:#ff6a00;
+    --orange-deep:#c2410c;
+    --ink:#16202b;
+    --ink-2:#4b5b6b;
+    --ink-3:#8593a1;
+    --line:#e5e9ee;
+    --bg:#f4f6f8;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 1px 2px rgba(16,32,48,.05), 0 8px 24px -12px rgba(16,32,48,.18);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+    line-height:1.45;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:480px;margin:0 auto;padding:0 14px 40px}
+
+  /* ---------- header ---------- */
+  header.top{
+    background:linear-gradient(160deg,var(--navy-deep) 0%,var(--navy) 62%,#12508f 100%);
+    color:#fff;
+    padding:18px 0 14px;
+    position:relative;
+    overflow:hidden;
+  }
+  header.top::after{
+    content:"";position:absolute;right:-50px;top:-70px;width:210px;height:210px;
+    background:radial-gradient(circle,rgba(255,255,255,.16),transparent 62%);
+  }
+  .top-inner{max-width:480px;margin:0 auto;padding:0 14px;position:relative;z-index:1}
+  .brand-row{display:flex;align-items:center;gap:8px}
+  .brand-mark{
+    width:22px;height:22px;border-radius:6px;background:var(--red);
+    display:grid;place-items:center;font-size:11px;font-weight:900;letter-spacing:-.5px;
+  }
+  .brand{font-size:13px;font-weight:800;letter-spacing:-.2px;opacity:.96}
+  .live{
+    margin-left:auto;font-size:11px;font-weight:700;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+    padding:3px 8px;border-radius:999px;
+  }
+  h1{margin:10px 0 4px;font-size:23px;line-height:1.28;letter-spacing:-.7px;font-weight:800}
+  h1 em{font-style:normal;color:#ffd2da}
+  .sub{font-size:12.5px;opacity:.82;line-height:1.5;margin:0}
+
+  .stat-row{display:flex;gap:8px;margin-top:14px}
+  .stat{
+    flex:1;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:9px 10px;backdrop-filter:blur(4px);
+  }
+  .stat b{display:block;font-size:17px;letter-spacing:-.4px}
+  .stat span{font-size:10.5px;opacity:.8}
+  .stat.hot{background:rgba(255,138,40,.22);border-color:rgba(255,138,40,.5)}
+  .stat.hot b{color:#ffd9b8}
+
+  /* ---------- sticky controls ---------- */
+  .controls{
+    position:sticky;top:0;z-index:20;
+    background:rgba(244,246,248,.94);
+    backdrop-filter:blur(10px);
+    padding:10px 0 8px;
+    border-bottom:1px solid var(--line);
+    margin:0 -14px 12px;
+    padding-left:14px;padding-right:14px;
+  }
+  .search{position:relative}
+  .search input{
+    width:100%;height:42px;border-radius:12px;border:1px solid var(--line);
+    background:#fff;padding:0 36px 0 36px;font-size:14px;color:var(--ink);
+    outline:none;transition:border-color .15s;
+  }
+  .search input::placeholder{color:var(--ink-3)}
+  .search input:focus{border-color:var(--navy)}
+  .search .ico{position:absolute;left:12px;top:11px;width:18px;height:18px;color:var(--ink-3)}
+  .search .clear{
+    position:absolute;right:8px;top:8px;width:26px;height:26px;border:0;border-radius:50%;
+    background:#eef1f4;color:var(--ink-2);font-size:14px;display:none;place-items:center;cursor:pointer
+  }
+  .search.has-value .clear{display:grid}
+
+  .chips{display:flex;gap:6px;overflow-x:auto;margin-top:9px;padding-bottom:2px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:999px;cursor:pointer;
+    transition:all .15s;white-space:nowrap;
+  }
+  .chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+  .chip .n{opacity:.6;font-weight:600;margin-left:3px;font-size:11px}
+  .chip.cp{border-color:#ffd2b0;background:#fff8f2;color:var(--orange-deep);font-weight:800}
+  .chip.cp[aria-pressed="true"]{background:linear-gradient(135deg,#ff5a00,#ff9017);border-color:#ff6a00;color:#fff}
+  .chip.cp .n{opacity:.85}
+
+  .sort-row{display:flex;align-items:center;gap:8px;margin-top:9px;padding-right:2px}
+  .seg{display:flex;background:#e9edf1;border-radius:10px;padding:3px;gap:2px}
+  .seg button{
+    border:0;background:transparent;font-size:11.5px;font-weight:700;color:var(--ink-2);
+    padding:6px 9px;border-radius:8px;cursor:pointer;white-space:nowrap;
+  }
+  .seg button[aria-pressed="true"]{background:#fff;color:var(--navy);box-shadow:0 1px 3px rgba(16,32,48,.12)}
+  .count{font-size:11.5px;color:var(--ink-3);margin-left:auto;margin-right:4px}
+
+  /* ---------- tip ---------- */
+  .tip{
+    margin:0 0 11px;background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:10px 12px;font-size:11.5px;color:var(--ink-2);line-height:1.55;
+    word-break:keep-all;
+  }
+  .tip b{color:var(--ink);font-weight:800}
+  .tip .k1{color:var(--orange-deep);font-weight:800}
+  .tip .k2{color:var(--green);font-weight:800}
+
+  /* ---------- list ---------- */
+  .grid{display:grid;grid-template-columns:1fr;gap:11px}
+  .card{
+    background:var(--card);border-radius:var(--radius);padding:14px;
+    box-shadow:var(--shadow);border:1px solid rgba(16,32,48,.04);
+  }
+  .card.cpwin{
+    border:1.5px solid #ffcfa8;
+    box-shadow:0 10px 26px -16px rgba(255,106,0,.65), var(--shadow);
+  }
+  .card-top{display:flex;align-items:center;gap:6px;margin-bottom:8px;flex-wrap:wrap}
+  .tag{
+    font-size:10.5px;font-weight:700;padding:3px 7px;border-radius:6px;
+    background:#eef2f7;color:var(--navy);
+  }
+  .tag.lowest{background:var(--red-soft);color:var(--red)}
+  .tag.first{background:#eaf3ff;color:#1557b0}
+  .tag.cp{background:linear-gradient(135deg,#ff5a00,#ff9017);color:#fff;font-weight:800}
+  .tag.even{background:#eef1f4;color:var(--ink-2)}
+  .dday{
+    margin-left:auto;font-size:11px;font-weight:700;color:var(--ink-2);
+    background:#f2f4f7;padding:3px 8px;border-radius:999px;
+  }
+  .dday.hot{background:var(--red);color:#fff}
+  .name{font-size:15px;font-weight:750;letter-spacing:-.3px;line-height:1.38;margin:0 0 2px}
+  .spec{font-size:11.5px;color:var(--ink-3);margin:0 0 10px}
+
+  .price-row{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+  .was{font-size:12.5px;color:var(--ink-3);text-decoration:line-through}
+  .now{font-size:22px;font-weight:850;letter-spacing:-.9px}
+  .now small{font-size:13px;font-weight:700;margin-left:1px}
+  .off{
+    font-size:12px;font-weight:800;color:#fff;background:var(--red);
+    padding:2px 7px;border-radius:6px;letter-spacing:-.2px;
+  }
+
+  .vs{
+    margin-top:10px;border-top:1px dashed var(--line);padding-top:9px;
+    display:flex;align-items:center;gap:8px;font-size:12.5px;
+  }
+  .vs .label{color:var(--ink-3);font-weight:600;font-size:11.5px;flex:0 0 auto}
+  .vs .num{font-weight:800;color:var(--ink);letter-spacing:-.3px}
+  .vs .diff{
+    margin-left:auto;font-weight:800;font-size:11.5px;padding:3px 8px;border-radius:7px;
+    white-space:nowrap;
+  }
+  .diff.win-costco{background:var(--green-soft);color:var(--green)}
+  .diff.win-coupang{background:#ffe9d6;color:#b44500;font-weight:850}
+  .diff.none{background:#f2f4f7;color:var(--ink-3);font-weight:700}
+  .vs-note{font-size:11px;color:var(--ink-3);margin:6px 0 0;line-height:1.45}
+
+  .cta{
+    margin-top:11px;width:100%;height:40px;border:0;border-radius:11px;
+    background:var(--navy);color:#fff;font-size:13px;font-weight:800;letter-spacing:-.2px;
+    display:flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;
+    text-decoration:none;
+  }
+  .cta:active{transform:translateY(1px)}
+  .cta.ghost{background:#eef2f7;color:var(--navy)}
+  .cta.semi{ background:#fff3e6;color:#b44500;border:1px solid #ffd2b0 }
+  .cta.hot{
+    height:44px;font-size:13.5px;
+    background:linear-gradient(135deg,#ff5a00 0%,#ff9017 100%);
+    box-shadow:0 10px 20px -12px rgba(255,90,0,.95);
+  }
+  .cta svg{width:14px;height:14px}
+  .cta.hot svg{width:15px;height:15px}
+
+  .empty{
+    text-align:center;padding:44px 16px;color:var(--ink-3);font-size:13.5px;
+    background:#fff;border-radius:var(--radius);border:1px dashed var(--line);
+  }
+  .empty b{display:block;color:var(--ink);font-size:15px;margin-bottom:6px}
+
+  /* ---------- store section ---------- */
+  .section-title{
+    display:flex;align-items:center;gap:8px;margin:22px 0 10px;
+    font-size:14px;font-weight:800;letter-spacing:-.3px;
+  }
+  .section-title .bar{width:3px;height:14px;background:var(--red);border-radius:2px}
+  .section-title .aside{margin-left:auto;font-size:11px;font-weight:600;color:var(--ink-3)}
+
+  .store{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+  .store-head{
+    background:linear-gradient(135deg,#0b3b6f,#12508f);color:#fff;padding:14px 15px;
+  }
+  .store-head h3{margin:0;font-size:15px;letter-spacing:-.3px}
+  .store-head p{margin:4px 0 0;font-size:11.5px;opacity:.8}
+  .open-now{
+    display:inline-flex;align-items:center;gap:5px;margin-top:9px;
+    background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);
+    border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:700;
+  }
+  .dot{width:6px;height:6px;border-radius:50%;background:#5ee29a;box-shadow:0 0 0 3px rgba(94,226,154,.25)}
+  .store-body{padding:4px 15px 14px}
+  .row{display:flex;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:12.5px}
+  .row:last-child{border-bottom:0}
+  .row .k{flex:0 0 74px;color:var(--ink-3);font-weight:700;font-size:11.5px;padding-top:1px}
+  .row .v{flex:1;color:var(--ink);font-weight:600;line-height:1.5}
+  .row .v .sub{display:block;font-weight:500;color:var(--ink-2);font-size:11.5px;margin-top:3px}
+  .row .v .hi{color:var(--red);font-weight:800}
+  .closed-line{display:flex;align-items:center;gap:6px}
+  .closed-line + .closed-line{margin-top:4px}
+  .badge-closed{
+    background:var(--red-soft);color:var(--red);font-weight:800;
+    font-size:10.5px;padding:2px 6px;border-radius:5px;
+  }
+
+  /* ---------- footer ---------- */
+  .note{
+    margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:12px 13px;font-size:11px;color:var(--ink-2);line-height:1.6;
+  }
+  .note b{color:var(--ink);font-weight:800}
+  .note ul{margin:6px 0 0;padding-left:16px}
+  .note li{margin:2px 0}
+  .disclosure{
+    margin-top:12px;padding:13px 14px;border-radius:12px;background:#eef2f7;
+    color:var(--ink-2);font-size:11px;line-height:1.6;text-align:center;
+  }
+  footer.foot{
+    text-align:center;color:var(--ink-3);font-size:10.5px;line-height:1.7;padding:18px 6px 0;
+  }
+  footer.foot a{color:var(--ink-3)}
+
+  @media (min-width:700px){
+    .wrap, .top-inner{max-width:940px}
+    header.top{padding:26px 0 20px}
+    h1{font-size:30px}
+    .grid{grid-template-columns:repeat(2,1fr);gap:14px}
+    .stat-row{max-width:560px}
+  }
+  @media (min-width:1040px){
+    .wrap, .top-inner{max-width:1120px}
+    .grid{grid-template-columns:repeat(3,1fr)}
+    .controls{border-radius:0 0 12px 12px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-inner">
+    <div class="brand-row">
+      <span class="brand-mark">송</span>
+      <span class="brand">송코코 · 코스트코 송도 할인 노트</span>
+      <span class="live">12월 1주 진행중</span>
+    </div>
+    <h1>이번 주 코스트코 송도,<br><em>쿠팡보다 얼마나 쌀까?</em></h1>
+    <p class="sub">2026.11.30 ~ 12.13 코스트코 매장 할인 인기 17개<br>같은 규격 쿠팡 최저가와 하나씩 맞춰봤어요</p>
+    <div class="stat-row">
+      <div class="stat"><b>17</b><span>핵심 할인 상품</span></div>
+      <div class="stat hot"><b>3</b><span>쿠팡이 더 싼 품목</span></div>
+      <div class="stat"><b>12/13</b><span>송도점 휴무</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="controls">
+    <div class="search" id="searchBox">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+      <input id="q" type="search" inputmode="search" placeholder="상품명 검색 (예: 하겐다즈, 세제)" autocomplete="off" />
+      <button class="clear" id="qClear" aria-label="검색어 지우기">×</button>
+    </div>
+    <div class="chips" id="chips">
+      <button class="chip" data-cat="all" aria-pressed="true">전체 <span class="n">17</span></button>
+      <button class="chip cp" data-cat="cpwin" aria-pressed="false">쿠팡이 더 쌈 <span class="n">3</span></button>
+      <button class="chip" data-cat="food" aria-pressed="false">식품·간식 <span class="n">10</span></button>
+      <button class="chip" data-cat="living" aria-pressed="false">생활·건강 <span class="n">4</span></button>
+      <button class="chip" data-cat="season" aria-pressed="false">시즌·가전 <span class="n">3</span></button>
+    </div>
+    <div class="sort-row">
+      <div class="seg" id="sort">
+        <button data-sort="cp" aria-pressed="true">쿠팡 우선</button>
+        <button data-sort="off" aria-pressed="false">할인율순</button>
+        <button data-sort="end" aria-pressed="false">마감임박순</button>
+      </div>
+      <span class="count" id="count">17개</span>
+    </div>
+  </div>
+
+  <p class="tip"><b>이렇게 비교했어요.</b> 같은 용량·개수 기준, 배송비 포함 가격입니다. <span class="k1">주황 버튼</span>은 쿠팡이 더 싼 품목, <span class="k2">회색 버튼</span>은 코스트코가 더 싸지만 회원권이 없거나 대용량이 부담될 때 쿠팡 단품·소분을 보는 용도예요.</p>
+
+  <div class="grid" id="grid"></div>
+
+  <h2 class="section-title"><span class="bar"></span>코스트코 송도점 정보<span class="aside">12월 기준</span></h2>
+  <div class="store">
+    <div class="store-head">
+      <h3>코스트코 송도점</h3>
+      <p>인천 연수구 컨벤시아대로230번길 60 (송도동 98)</p>
+      <span class="open-now" id="storeStatus"><span class="dot"></span>영업시간 09:00 – 22:00</span>
+    </div>
+    <div class="store-body">
+      <div class="row">
+        <div class="k">영업시간</div>
+        <div class="v">매일 09:00 – 22:00<span class="sub">명절 당일 휴무, 전날은 19:00까지</span></div>
+      </div>
+      <div class="row">
+        <div class="k">12월 휴무</div>
+        <div class="v">
+          <div class="closed-line"><span class="hi">12/13(일)</span><span class="badge-closed">D-12</span></div>
+          <div class="closed-line"><span class="hi">12/27(일)</span></div>
+          <span class="sub">매월 둘째·넷째 일요일 의무휴업</span>
+        </div>
+      </div>
+      <div class="row">
+        <div class="k">이번 주<br>로드쇼</div>
+        <div class="v">노이즈(NOIZ) 의류<span class="sub">11/23 – 12/6 · 매장 1층 행사장</span></div>
+      </div>
+      <div class="row">
+        <div class="k">다음<br>로드쇼</div>
+        <div class="v">요이츠(YOITZ) 의류<span class="sub">12/7 – 12/20</span></div>
+      </div>
+      <div class="row">
+        <div class="k">전화</div>
+        <div class="v">1899-9900<span class="sub">대표번호 · 매장 연결</span></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="section-title"><span class="bar"></span>가격은 이렇게 확인했어요</h2>
+  <div class="note">
+    <b>코스트코 할인가</b> — 2026년 11월 30일 시작된 매장 할인 기준(정가·할인액·종료일). 온라인몰과 매장 가격은 다를 수 있어 매장 할인가를 기준으로 했습니다.
+    <ul>
+      <li>매장별로 할인 적용 상품과 재고가 다릅니다. 방문 전 매장에 확인하세요.</li>
+      <li>송도점 휴무일(12/13, 12/27)과 겹치는 할인은 12/12(토)까지 사는 게 안전합니다.</li>
+      <li><b>쿠팡 참고가</b> — 2026년 12월 1일 쿠팡에서 확인한 동일·유사 규격 최저가(무료배송 또는 배송비 포함). 홈페이지 가격은 수시로 바뀌지만, 비교 시점은 12월 1일 하나로 맞췄습니다.</li>
+      <li>쿠팡이 더 싼 품목은 카드에 <b>쿠팡 ○○원 저렴</b>으로 표시했고, 위 <b>쿠팡이 더 쌈</b> 필터로 한 번에 모아 볼 수 있어요.</li>
+      <li>가격은 조회 시점 기준이며, 판매처 사정에 따라 수시로 바뀝니다.</li>
+    </ul>
+  </div>
+
+  <div class="disclosure">
+    이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+  </div>
+
+  <footer class="foot">
+    송코코 · 코스트코 송도 할인 노트 (시안 v2)<br>
+    데이터 기준 2026-12-01 · 코스트코 매장 할인 / 쿠팡 검색가
+  </footer>
+</div>
+
+<script>
+/* =========================================================
+   상품 데이터
+   - list : 코스트코 정가
+   - price: 코스트코 매장 할인가
+   - end  : 할인 종료일
+   - cp   : 쿠팡 참고가(동일·유사 규격 최저가). null이면 동일 규격 없음
+   - cpNote: 쿠팡가 부가 설명
+   - partner: 쿠팡 파트너스 링크를 넣을 자리 (비우면 쿠팡 검색으로 연결)
+   ========================================================= */
+const TODAY = new Date('2026-12-01T00:00:00+09:00');
+const DATA = [
+  { id:'pumpkin', cat:'food', tag:'처음 할인',
+    name:'호박파이', spec:'코스트코 베이커리 · 1개', list:14990, price:9990, end:'2026-12-06',
+    cp:null, cpNote:'같은 규격 상품이 없어요 · 가장 비슷한 건 피스피스 미니펌킨파이 480g 32,500원',
+    query:'호박파이', partner:'https://link.coupang.com/a/i74FHcGK4G' },
+
+  { id:'haagen', cat:'food', tag:'역대 최저가',
+    name:'하겐다즈 크리스피샌드위치', spec:'60ml × 8입', list:29790, price:19990, end:'2026-12-06',
+    cp:32920, cpNote:'동일 구성 8입 · 드라이아이스 포장 구매대행 (12/1 조회)',
+    query:'하겐다즈 크리스피 샌드위치 8개', partner:'https://link.coupang.com/a/i74mCmcyke' },
+
+  { id:'coke', cat:'food', tag:'쿠팡이 더 쌈',
+    name:'코카콜라 350ml', spec:'350ml × 24캔', list:25790, price:21990, end:'2026-12-13',
+    cp:18980, cpNote:'쿠팡 로켓배송 350ml × 24캔 18,980원 · 코스트코보다 3,010원 저렴 (12/1 조회)',
+    query:'코카콜라 350ml 24캔', partner:'https://link.coupang.com/a/i74jLVnJbo' },
+
+  { id:'spam', cat:'food', tag:'쿠팡이 더 쌈',
+    name:'스팸 클래식', spec:'340g × 6캔', list:29990, price:26990, end:'2026-12-13',
+    cp:24780, cpNote:'쿠팡 로켓배송 340g × 6캔 24,780원 · 코스트코보다 2,210원 저렴 (12/1 조회)',
+    query:'스팸 클래식 340g 6개', partner:'https://link.coupang.com/a/i74lh251Sm' },
+
+  { id:'gatorade', cat:'food', tag:'역대 최저가',
+    name:'게토레이 런', spec:'600ml × 12병', list:12490, price:8990, end:'2026-12-13',
+    cp:11850, cpNote:'600ml × 12개 기준',
+    query:'게토레이 런 600ml 12개', partner:'https://link.coupang.com/a/i74nsiNWmq' },
+
+  { id:'maxbong', cat:'food', tag:'',
+    name:'맥스봉 치즈플러스', spec:'40g × 33개입', list:15990, price:11490, end:'2026-12-06',
+    cp:18900, cpNote:'33개입 코스트코 대용량 구성',
+    query:'맥스봉 치즈플러스 40g 33개', partner:'https://link.coupang.com/a/i74oxoEPlJ' },
+
+  { id:'honey', cat:'food', tag:'',
+    name:'청년떡집 말랑말랑 꿀오랑', spec:'340g', list:14790, price:11790, end:'2026-12-06',
+    cp:15110, cpNote:'340g 1개 기준',
+    query:'청년떡집 꿀오랑 340g', partner:'https://link.coupang.com/a/i74p7EqdQi' },
+
+  { id:'cupnoodle', cat:'food', tag:'거의 같은 값',
+    name:'농심 육개장 사발면', spec:'86g × 24개', list:21790, price:18890, end:'2026-12-06',
+    cp:19000, cpNote:'쿠팡 24개 19,000원 · 코스트코와 110원 차이, 사실상 같은 값 (12/1 조회)',
+    query:'육개장 사발면 86g 24개', partner:'https://link.coupang.com/a/i74rfmHqAD' },
+
+  { id:'sagol', cat:'food', tag:'',
+    name:'소스락 한우 사골육수', spec:'3g × 80알', list:14490, price:11590, end:'2026-12-13',
+    cp:22900, cpNote:'3g × 80개 동일 구성',
+    query:'소스락 한우 사골육수 3g 80개', partner:'https://link.coupang.com/a/i74sg25JT2' },
+
+  { id:'olive', cat:'food', tag:'역대 최저가',
+    name:'커클랜드 시그니춰 테라디바리 올리브유', spec:'엑스트라버진 · 1L', list:18990, price:15990, end:'2026-12-10',
+    cp:21500, cpNote:'테라디바리 1L 동일 품목',
+    query:'커클랜드 테라디바리 올리브유 1L', partner:'https://link.coupang.com/a/i74wOxJdiS' },
+
+  { id:'tech', cat:'living', tag:'역대 최저가',
+    name:'테크 울드라이 캡슐세제', spec:'50입', list:14490, price:11490, end:'2026-12-13',
+    cp:16120, cpNote:'50입 1개 기준',
+    query:'테크 울드라이 캡슐세제 50입', partner:'https://link.coupang.com/a/i74xUpicQC' },
+
+  { id:'kleenex', cat:'living', tag:'역대 최저가',
+    name:'크리넥스 라이트핏V 마스크', spec:'KF94 대형 · 30매', list:11490, price:8990, end:'2026-12-06',
+    cp:13900, cpNote:'KF94 대형 30매 기준',
+    query:'크리넥스 라이트핏 V KF94 30매', partner:'https://link.coupang.com/a/i74yWmqQPQ' },
+
+  { id:'listerine', cat:'living', tag:'',
+    name:'리스테린 쿨민트', spec:'1.5L × 2병', list:19990, price:15490, end:'2026-12-06',
+    cp:22790, cpNote:'1.5L × 2 구성 구매대행',
+    query:'리스테린 쿨민트 1.5L 2개', partner:'https://link.coupang.com/a/i74AoUbp2y' },
+
+  { id:'multivit', cat:'living', tag:'역대 최저가',
+    name:'커클랜드 데일리 멀티비타민', spec:'1,515mg × 500정', list:31490, price:24990, end:'2026-12-06',
+    cp:37960, cpNote:'500정 정품 구성 (무료배송)',
+    query:'커클랜드 데일리 멀티비타민 500정', partner:'' },
+
+  { id:'unold', cat:'season', tag:'',
+    name:'우놀드 복합식 가습기', spec:'5.5L · UHM-873900', list:142990, price:82990, end:'2026-12-20',
+    cp:87300, cpNote:'동일 모델 UHM-873900',
+    query:'우놀드 복합식 가습기 5.5L', partner:'https://link.coupang.com/a/i74CQldUmi' },
+
+  { id:'beurer', cat:'season', tag:'쿠팡이 더 쌈',
+    name:'보이러 전기요 1인용', spec:'80 × 150cm · UB 60', list:99900, price:89900, end:'2026-12-06',
+    cp:60000, cpNote:'쿠팡 UB 60 1인용(80×150) 60,000원 · 코스트코보다 29,900원 저렴 (12/1 조회)',
+    query:'보이러 전기요 1인용 UB60', partner:'https://link.coupang.com/a/i74DUZdvHw' },
+
+  { id:'tree', cat:'season', tag:'역대 최저가',
+    name:'LED 크리스마스 트리', spec:'2.2m', list:559990, price:419990, end:'2026-12-06',
+    cp:649990, cpNote:'구매대행 599,990원 + 배송비 50,000원 = 649,990원 (12/1 조회)',
+    query:'LED 크리스마스 트리 2.2m', partner:'https://link.coupang.com/a/i74EPh3lOm' }
+];
+
+const won = n => n.toLocaleString('ko-KR');
+const catName = { all:'전체', cpwin:'쿠팡이 더 쌈', food:'식품·간식', living:'생활·건강', season:'시즌·가전' };
+
+function daysLeft(end){
+  const e = new Date(end + 'T00:00:00+09:00');
+  return Math.round((e - TODAY) / 86400000);
+}
+function endLabel(end){
+  const d = daysLeft(end);
+  if (d <= 0) return '오늘 마감';
+  if (d === 1) return '내일 마감';
+  return 'D-' + d;
+}
+
+/* 쿠팡 대비 위치: coupang(쿠팡이 더 쌈) / even(거의 같은 값) / costco(코스트코가 더 쌈) / nospec */
+function cpState(it){
+  if (it.cp === null) return 'nospec';
+  const d = it.cp - it.price;
+  if (d < 0) return 'coupang';
+  if (d <= Math.max(500, it.price * 0.01)) return 'even';
+  return 'costco';
+}
+
+const state = { cat:'all', sort:'cp', q:'' };
+const rankOf = it => cpState(it) === 'coupang' ? 0 : (cpState(it) === 'even' ? 1 : 2);
+
+function matches(it){
+  if (state.cat === 'cpwin') return cpState(it) === 'coupang';
+  if (state.cat !== 'all' && it.cat !== state.cat) return false;
+  if (state.q === '') return true;
+  return (it.name + ' ' + it.spec + ' ' + catName[it.cat]).toLowerCase().includes(state.q.toLowerCase());
+}
+
+function setChipCounts(){
+  const counts = {
+    all: DATA.length,
+    cpwin: DATA.filter(it => cpState(it) === 'coupang').length
+  };
+  ['food','living','season'].forEach(c => counts[c] = DATA.filter(it => it.cat === c).length);
+  document.querySelectorAll('#chips .chip').forEach(ch => {
+    const n = ch.querySelector('.n');
+    if (n && counts[ch.dataset.cat] != null) n.textContent = counts[ch.dataset.cat];
+  });
+}
+
+function render(){
+  const grid = document.getElementById('grid');
+  let items = DATA.filter(matches);
+
+  const offOf = it => 1 - it.price / it.list;
+  const saveOf = it => (it.cp === null ? 0 : it.price - it.cp);
+  items.sort((a,b) => {
+    if (state.sort === 'cp'){
+      return (rankOf(a) - rankOf(b))
+        || (offOf(b) - offOf(a))
+        || (saveOf(b) - saveOf(a));
+    }
+    if (state.sort === 'end'){
+      return (daysLeft(a.end) - daysLeft(b.end)) || (offOf(b) - offOf(a));
+    }
+    return (offOf(b) - offOf(a)) || (daysLeft(a.end) - daysLeft(b.end));
+  });
+
+  document.getElementById('count').textContent = items.length + '개';
+
+  if (!items.length){
+    grid.innerHTML = '<div class="empty"><b>조건에 맞는 상품이 없어요</b>다른 상품명이나 필터로 찾아보세요.</div>';
+    return;
+  }
+
+  grid.innerHTML = items.map(it => {
+    const off = Math.round((1 - it.price / it.list) * 100);
+    const d = daysLeft(it.end);
+    const hot = d <= 4 ? ' hot' : '';
+    const st = cpState(it);
+    const tagCls = it.tag === '역대 최저가' ? ' lowest' : (it.tag === '처음 할인' ? ' first' : '');
+    const cpTag = st === 'coupang'
+      ? '<span class="tag cp">쿠팡이 더 쌈</span>'
+      : (st === 'even' ? '<span class="tag even">거의 같은 값</span>' : '');
+    const plainTag = (it.tag && it.tag !== '쿠팡이 더 쌈' && it.tag !== '거의 같은 값')
+      ? `<span class="tag${tagCls}">${it.tag}</span>` : '';
+    const tagHtml = `<span class="tag">${catName[it.cat]}</span>` + plainTag + cpTag;
+
+    let vsInner = '', note = '';
+    if (it.cp === null){
+      vsInner = `<span class="label">쿠팡</span><span class="diff none">동일 규격 없음</span>`;
+      note = it.cpNote ? `<p class="vs-note">${it.cpNote}</p>` : '';
+    } else {
+      const diff = it.cp - it.price;
+      let win;
+      if (diff > 0) win = `<span class="diff win-costco">코스트코 ${won(diff)}원 저렴</span>`;
+      else if (diff < 0) win = `<span class="diff win-coupang">쿠팡 ${won(-diff)}원 저렴</span>`;
+      else win = `<span class="diff none">동일 가격</span>`;
+      if (st === 'even') win = `<span class="diff none">거의 같은 값 (${won(diff)}원 차)</span>`;
+      vsInner = `<span class="label">쿠팡 최저가</span><span class="num">${won(it.cp)}원</span>${win}`;
+      note = it.cpNote ? `<p class="vs-note">${it.cpNote}</p>` : '';
+    }
+
+    const href = it.partner || ('https://www.coupang.com/np/search?q=' + encodeURIComponent(it.query));
+    let ctaCls = 'cta ghost', ctaText = '회원권 없이 쿠팡 단품·소분 보기';
+    if (st === 'coupang'){ ctaCls = 'cta hot'; ctaText = '쿠팡 최저가로 바로 사기'; }
+    else if (st === 'even'){ ctaCls = 'cta semi'; ctaText = '쿠팡에서 단품으로 보기'; }
+    else if (st === 'nospec'){ ctaText = '쿠팡 유사품·후기 보기'; }
+
+    return `
+    <article class="card${st === 'coupang' ? ' cpwin' : ''}" data-id="${it.id}">
+      <div class="card-top">
+        ${tagHtml}
+        <span class="dday${hot}">${endLabel(it.end)}</span>
+      </div>
+      <h3 class="name">${it.name}</h3>
+      <p class="spec">${it.spec}</p>
+      <div class="price-row">
+        <span class="was">${won(it.list)}원</span>
+        <span class="now">${won(it.price)}<small>원</small></span>
+        <span class="off">${off}%</span>
+      </div>
+      <div class="vs">${vsInner}</div>
+      ${note}
+      <a class="${ctaCls}" href="${href}" target="_blank" rel="noopener sponsored">
+        ${ctaText}
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7"></path><path d="M9 7h8v8"></path></svg>
+      </a>
+    </article>`;
+  }).join('');
+}
+
+document.getElementById('chips').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  state.cat = b.dataset.cat;
+  [...document.querySelectorAll('.chip')].forEach(c => c.setAttribute('aria-pressed', String(c === b)));
+  render();
+});
+
+document.getElementById('sort').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  state.sort = b.dataset.sort;
+  [...document.querySelectorAll('#sort button')].forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  render();
+});
+
+const qInput = document.getElementById('q');
+qInput.addEventListener('input', () => {
+  state.q = qInput.value.trim();
+  document.getElementById('searchBox').classList.toggle('has-value', state.q.length > 0);
+  render();
+});
+document.getElementById('qClear').addEventListener('click', () => {
+  qInput.value = ''; state.q = '';
+  document.getElementById('searchBox').classList.remove('has-value');
+  qInput.focus(); render();
+});
+
+/* 송도점 영업 상태 (휴무일: 매월 둘째·넷째 일요일 → 12월은 13일·27일) */
+(function storeStatus(){
+  const el = document.getElementById('storeStatus');
+  if (!el) return;
+  const now = new Date();
+  const closed = now.getMonth() === 11 && (now.getDate() === 13 || now.getDate() === 27);
+  const h = now.getHours() + now.getMinutes() / 60;
+  const open = h >= 9 && h < 22;
+  let text;
+  if (closed) text = '오늘 휴무 · 다음 영업일 09:00 오픈';
+  else if (open) text = '지금 영업 중 · 22:00 마감';
+  else if (h < 9) text = '영업 전 · 오늘 09:00 오픈';
+  else text = '영업 종료 · 내일 09:00 오픈';
+  el.innerHTML = '<span class="dot"></span>' + text;
+  el.style.opacity = (closed || !open) ? '.92' : '1';
+})();
+
+setChipCounts();
+render();
+</script>
+</body>
+</html>
